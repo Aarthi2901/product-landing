@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aarthi Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background:black;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: orange;
+        }
+        section {
+            padding: 40px;
+            margin: 20px;
+            background: rgb(218, 232, 238);
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+        #skills ul {
+            margin-left: 20px;
+        }
+        .project {
+            padding: 10px;
+            border-left: 4px solid orange;
+            margin-bottom: 10px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 400px;
+            margin: auto;
+        }
+        input, textarea {
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            background: orange;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: darkorange;
+        }
+
+        button:active {
+            background: orangered;
+        }
+
+        button:focus {
+            outline: 2px solid black;
+        }
+        .icons {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .icons a {
+            font-size: 22px;
+            margin: 0 10px;
+            color: #333;
+            transition: 0.3s;
+        }
+
+        .icons a:hover {
+            color: orange;
+            transform: scale(1.2);
+        }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+
+            section {
+                padding: 20px;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<header>
+    <h1>Aarthi C</h1>
+    <p>Front-End Web Developer</p>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>Hello! I am Aarthi, a passionate web developer.</p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+       I am a B.Tech Information Technology student at Mahendra Engineering College for Women, passionate about creating responsive, user-friendly websites and continuously enhancing my front-end development skills.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Java Programming</li>
+        <li>MySQL</li>
+        <li>GitHub & VS Code</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+        <h3>Trip Organizer Website</h3>
+        <p>
+          Developed a responsive web-based travel guide using HTML, CSS, and JavaScript with an intuitive homepage and categorized travel recommendations, along with engaging visuals.
+Implemented About Us and Contact Us pages with a functional form, focusing on clean navigation, well-structured content, and enhanced user experience.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Internship</h2>
+    <p>Completed a web designing internship at Ooduga Tech, Salem, where I built responsive websites using HTML, CSS, and JavaScript, and enhanced my skills in front-end technologies and version control tools like VS Code.</p>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <p>B.Tech IT (2022–2026)</p>
+    <p>HSC: 74%</p>
+    <p>SSLC: 83.6%</p>
+</section>
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+    <div class="icons">
+        <a href="https://www.linkedin.com/in/AarthiChennakrishnan/" target="_blank">
+            <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+</section>
+
+</main>
+<footer>
+    <p>&copy; 2026 Aarthi Portfolio</p>
+</footer>
+
+</body>
+</html>
